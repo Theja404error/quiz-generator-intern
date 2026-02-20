@@ -1,0 +1,82 @@
+{
+  "report_generated": "2026-02-20 10:07:24",
+  "student": "Akshay",
+  "topic": "Technology",
+  "difficulty": "Easy",
+  "score": 2,
+  "total_questions": 5,
+  "percentage": 40.0,
+  "ai_report": "Overall Performance: Akshay, you recently completed a quiz on the topic of Technology with a score of 2/5, which is 40.0%. While this score indicates that there is room for improvement, it's essential to acknowledge that you have taken the first step by attempting the quiz and can now build upon this experience.\n\nStrengths: Although you faced challenges with some questions, it's crucial to recognize that you were able to answer a portion of the quiz correctly. This demonstrates that you have some foundational knowledge in Technology, which can be expanded upon.\n\nAreas for Improvement: The questions you got wrong, such as the primary function of a computer's operating system, the meaning of 'byte' in computer terminology, and the purpose of a firewall, highlight key areas where you need to focus your studies. Understanding these concepts is fundamental to grasping Technology as a whole.\n\nStudy Recommendations: To improve, I recommend revisiting the basics of computer systems, focusing on operating systems, data storage (including terms like 'byte'), and security measures like firewalls. Utilizing online resources such as technology tutorials, educational videos, and practice quizzes can help solidify your understanding of these topics.\n\nMotivation: Remember, Akshay, that learning is a process, and it's okay to start with challenges. Your score is not a reflection of your potential but rather an indicator of where you currently stand. With dedication and the right approach, you can significantly improve your knowledge in Technology. Keep pushing forward, and don't hesitate to seek help when needed. You have the capacity to grow and excel in this subject.",
+  "detailed_answers": [
+    {
+      "question_no": 1,
+      "question": "What is the primary function of a computer's operating system?",
+      "options": [
+        "A) To manage hardware and software resources",
+        "B) To connect to the internet",
+        "C) To play video games",
+        "D) To charge the battery"
+      ],
+      "your_answer": "D",
+      "correct_answer": "A",
+      "is_correct": false,
+      "explanation": "The operating system manages computer hardware and software resources, providing a platform for running applications."
+    },
+    {
+      "question_no": 2,
+      "question": "Which of the following is a type of computer input device?",
+      "options": [
+        "A) Keyboard",
+        "B) Monitor",
+        "C) Printer",
+        "D) Router"
+      ],
+      "your_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "explanation": "A keyboard is a type of input device used to type text and commands into a computer."
+    },
+    {
+      "question_no": 3,
+      "question": "What does the term 'byte' refer to in computer terminology?",
+      "options": [
+        "A) A unit of computer memory",
+        "B) A type of computer processor",
+        "C) A high-speed internet connection",
+        "D) A type of programming language"
+      ],
+      "your_answer": "D",
+      "correct_answer": "A",
+      "is_correct": false,
+      "explanation": "A byte is a unit of digital information, representing 8 binary digits, used to measure computer memory and storage."
+    },
+    {
+      "question_no": 4,
+      "question": "What is the purpose of a firewall in computer security?",
+      "options": [
+        "A) To protect against malware and unauthorized access",
+        "B) To improve computer performance",
+        "C) To connect to a wireless network",
+        "D) To back up data"
+      ],
+      "your_answer": "B",
+      "correct_answer": "A",
+      "is_correct": false,
+      "explanation": "A firewall helps protect a computer or network from malware, unauthorized access, and other security threats."
+    },
+    {
+      "question_no": 5,
+      "question": "Which of the following is a type of computer software?",
+      "options": [
+        "A) Microsoft Office",
+        "B) A computer mouse",
+        "C) A wireless router",
+        "D) A high-definition monitor"
+      ],
+      "your_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "explanation": "Microsoft Office is a type of application software, providing tools for word processing, spreadsheet analysis, and presentation design."
+    }
+  ]
+}

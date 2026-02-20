@@ -1,0 +1,75 @@
+{
+  "quizzes": [
+    {
+      "name": "Akshay",
+      "topic": "Cars",
+      "difficulty": "hard",
+      "date": "2026-02-20 09:46:39",
+      "score": 2,
+      "total_questions": 10,
+      "percentage": 20.0,
+      "answers": [
+        {
+          "question": "What is the primary purpose of a cars Positive Crankcase Ventilation (PCV) system?",
+          "your_answer": "A",
+          "correct_answer": "A",
+          "is_correct": true
+        },
+        {
+          "question": "Which of the following types of suspension systems is commonly used in high-performance cars to improve handling and stability?",
+          "your_answer": "C",
+          "correct_answer": "B",
+          "is_correct": false
+        },
+        {
+          "question": "What is the term for the process of removing material from a cylinder wall to increase the diameter and improve engine performance?",
+          "your_answer": "C",
+          "correct_answer": "B",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following engine components is responsible for controlling the amount of fuel injected into the engine's cylinders?",
+          "your_answer": "C",
+          "correct_answer": "C",
+          "is_correct": true
+        },
+        {
+          "question": "What is the purpose of a cars Exhaust Gas Recirculation (EGR) system?",
+          "your_answer": "B",
+          "correct_answer": "A",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following types of transmission systems is commonly used in high-performance cars to provide quick and precise shifting?",
+          "your_answer": "A",
+          "correct_answer": "D",
+          "is_correct": false
+        },
+        {
+          "question": "What is the term for the process of using a specialized tool to reshape the surface of a valve seat to improve engine performance?",
+          "your_answer": "C",
+          "correct_answer": "D",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following engine components is responsible for providing a high-voltage spark to the engine's spark plugs?",
+          "your_answer": "D",
+          "correct_answer": "A",
+          "is_correct": false
+        },
+        {
+          "question": "What is the purpose of a cars Oxygen Sensor (O2 sensor)?",
+          "your_answer": "D",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following types of brake systems is commonly used in high-performance cars to provide improved stopping power and heat dissipation?",
+          "your_answer": "D",
+          "correct_answer": "C",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

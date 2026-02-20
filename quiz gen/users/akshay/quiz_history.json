@@ -1,0 +1,205 @@
+{
+  "user": "Akshay",
+  "quizzes": [
+    {
+      "topic": "cars",
+      "difficulty": "easy",
+      "date": "2026-02-20 09:56:00",
+      "score": 1,
+      "total_questions": 5,
+      "percentage": 20.0,
+      "answers": [
+        {
+          "question": "What is the primary function of a car's air filter?",
+          "your_answer": "B",
+          "correct_answer": "D",
+          "is_correct": false
+        },
+        {
+          "question": "Which part of a car is responsible for transmitting power from the engine to the wheels?",
+          "your_answer": "D",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "What is the purpose of a car's parking brake?",
+          "your_answer": "D",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "Which safety feature is designed to deploy in the event of a collision to protect occupants?",
+          "your_answer": "A",
+          "correct_answer": "B",
+          "is_correct": false
+        },
+        {
+          "question": "What type of fuel is commonly used to power most cars?",
+          "your_answer": "B",
+          "correct_answer": "B",
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "topic": "Music",
+      "difficulty": "easy",
+      "date": "2026-02-20 10:00:36",
+      "score": 1,
+      "total_questions": 5,
+      "percentage": 20.0,
+      "answers": [
+        {
+          "question": "What is the largest instrument in a typical orchestra?",
+          "your_answer": "A",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following musical genres originated in New Orleans?",
+          "your_answer": "D",
+          "correct_answer": "A",
+          "is_correct": false
+        },
+        {
+          "question": "What is the term for a group of musicians who play stringed instruments?",
+          "your_answer": "C",
+          "correct_answer": "B",
+          "is_correct": false
+        },
+        {
+          "question": "Who is often referred to as the 'King of Rock and Roll'?",
+          "your_answer": "D",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "What is the name of the famous music festival held on a dairy farm in New York in 1969?",
+          "your_answer": "C",
+          "correct_answer": "C",
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "difficulty": "easy",
+      "date": "2026-02-20 10:04:25",
+      "score": 1,
+      "total_questions": 5,
+      "percentage": 20.0,
+      "answers": [
+        {
+          "question": "Which sport is played with an oval-shaped ball and has four quarters?",
+          "your_answer": "B",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following sports is played on ice?",
+          "your_answer": "C",
+          "correct_answer": "B",
+          "is_correct": false
+        },
+        {
+          "question": "Which sport is known for its use of a racket and a ball?",
+          "your_answer": "A",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following sports is a team sport played with a round ball and goals at each end of the field?",
+          "your_answer": "D",
+          "correct_answer": "B",
+          "is_correct": false
+        },
+        {
+          "question": "Which sport is an individual sport that involves running at high speeds around a track?",
+          "your_answer": "D",
+          "correct_answer": "D",
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "topic": "Technology",
+      "difficulty": "easy",
+      "date": "2026-02-20 10:07:19",
+      "score": 2,
+      "total_questions": 5,
+      "percentage": 40.0,
+      "answers": [
+        {
+          "question": "What is the primary function of a computer's operating system?",
+          "your_answer": "D",
+          "correct_answer": "A",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following is a type of computer input device?",
+          "your_answer": "A",
+          "correct_answer": "A",
+          "is_correct": true
+        },
+        {
+          "question": "What does the term 'byte' refer to in computer terminology?",
+          "your_answer": "D",
+          "correct_answer": "A",
+          "is_correct": false
+        },
+        {
+          "question": "What is the purpose of a firewall in computer security?",
+          "your_answer": "B",
+          "correct_answer": "A",
+          "is_correct": false
+        },
+        {
+          "question": "Which of the following is a type of computer software?",
+          "your_answer": "A",
+          "correct_answer": "A",
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "topic": "Science",
+      "difficulty": "easy",
+      "date": "2026-02-20 10:13:47",
+      "score": 0,
+      "total_questions": 5,
+      "percentage": 0.0,
+      "answers": [
+        {
+          "question": "What is the largest planet in our solar system?",
+          "your_answer": "D",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "Which part of a plant makes food through photosynthesis?",
+          "your_answer": "A",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "What is the process called when plants release water vapor into the air?",
+          "your_answer": "B",
+          "correct_answer": "C",
+          "is_correct": false
+        },
+        {
+          "question": "Which sense organ helps us to maintain balance?",
+          "your_answer": "C",
+          "correct_answer": "B",
+          "is_correct": false
+        },
+        {
+          "question": "What is the scientific term for the study of the structure of the Earth?",
+          "your_answer": "C",
+          "correct_answer": "A",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

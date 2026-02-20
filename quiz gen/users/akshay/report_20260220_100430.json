@@ -1,0 +1,82 @@
+{
+  "report_generated": "2026-02-20 10:04:30",
+  "student": "AKSHAY",
+  "topic": "Sports",
+  "difficulty": "Easy",
+  "score": 1,
+  "total_questions": 5,
+  "percentage": 20.0,
+  "ai_report": "Overall Performance: \nAkshay scored 1/5, which is 20.0% on the sports quiz. This result indicates that there is room for improvement in understanding various aspects of sports.\n\nStrengths: \nAlthough Akshay did not perform well overall, it is essential to recognize that they were able to answer one question correctly, showing some knowledge in the topic of sports.\n\nAreas for Improvement: \nAkshay struggled with identifying sports based on their equipment, playing field, and rules. Specifically, they had difficulty recognizing American football (oval-shaped ball and four quarters), ice hockey (played on ice), tennis or similar racket sports (racket and ball), and soccer or similar team sports (round ball and goals at each end of the field).\n\nStudy Recommendations: \nTo improve their knowledge of sports, Akshay should focus on learning the basic rules, equipment, and playing conditions of various sports. They can start by researching and watching videos about different sports, such as American football, ice hockey, tennis, and soccer. Additionally, practicing with sample quizzes and reading sports-related articles can help reinforce their understanding.\n\nMotivation: \nAkshay, don't be discouraged by this result – it's an opportunity to learn and grow. With dedication and practice, you can improve your knowledge of sports and achieve better results in the future. Keep a positive attitude, stay motivated, and you will see progress over time.",
+  "detailed_answers": [
+    {
+      "question_no": 1,
+      "question": "Which sport is played with an oval-shaped ball and has four quarters?",
+      "options": [
+        "A) Soccer",
+        "B) Basketball",
+        "C) American Football",
+        "D) Baseball"
+      ],
+      "your_answer": "B",
+      "correct_answer": "C",
+      "is_correct": false,
+      "explanation": "American Football is the sport that is typically played with an oval-shaped ball and is divided into four quarters."
+    },
+    {
+      "question_no": 2,
+      "question": "Which of the following sports is played on ice?",
+      "options": [
+        "A) Tennis",
+        "B) Hockey",
+        "C) Golf",
+        "D) Cricket"
+      ],
+      "your_answer": "C",
+      "correct_answer": "B",
+      "is_correct": false,
+      "explanation": "Hockey is the sport that is played on ice, specifically ice hockey."
+    },
+    {
+      "question_no": 3,
+      "question": "Which sport is known for its use of a racket and a ball?",
+      "options": [
+        "A) Football",
+        "B) Basketball",
+        "C) Tennis",
+        "D) Boxing"
+      ],
+      "your_answer": "A",
+      "correct_answer": "C",
+      "is_correct": false,
+      "explanation": "Tennis is the sport that is known for its use of a racket and a ball."
+    },
+    {
+      "question_no": 4,
+      "question": "Which of the following sports is a team sport played with a round ball and goals at each end of the field?",
+      "options": [
+        "A) Rugby",
+        "B) Soccer",
+        "C) Basketball",
+        "D) Volleyball"
+      ],
+      "your_answer": "D",
+      "correct_answer": "B",
+      "is_correct": false,
+      "explanation": "Soccer is the team sport that is played with a round ball and has goals at each end of the field."
+    },
+    {
+      "question_no": 5,
+      "question": "Which sport is an individual sport that involves running at high speeds around a track?",
+      "options": [
+        "A) Swimming",
+        "B) Cycling",
+        "C) Boxing",
+        "D) Track and Field"
+      ],
+      "your_answer": "D",
+      "correct_answer": "D",
+      "is_correct": true,
+      "explanation": "Track and Field is the sport that involves running at high speeds around a track, among other events."
+    }
+  ]
+}
